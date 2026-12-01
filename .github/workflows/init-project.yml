@@ -31,7 +31,7 @@ jobs:
       # Без установки зависимостей: мастер сам делает pnpm install после переименования
       # пакетов, как у человека, запускающего его на свежей копии (README.md).
       - name: Node + pnpm
-        uses: pnpm/setup@v1
+        uses: pnpm/setup@v3
         with:
           runtime: node@22
           install: false
